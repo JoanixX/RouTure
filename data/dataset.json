@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset_version": "osm-lima-20261128",
+  "source_repository": "https://github.com/joako-baneado/robustez-vial-surco-lamolina",
+  "source_inventory_fingerprint": "997a53cbe95d7178ea20cdbbb122b62749a8b0decd0bd95507a880dc21766d3b",
+  "license": "ODbL-1.0",
+  "crs": "EPSG:32718",
+  "context_graph_path": "data/raw/context.graphml",
+  "areas": {
+    "combined": {
+      "graph_path": "data/raw/combined.graphml",
+      "panel_path": "data/processed/legacy-od-combined.json",
+      "panel_version": "legacy-seed42-48x32",
+      "facilities_path": "data/processed/facilities-combined.json",
+      "centrality_path": "data/processed/centrality-combined.csv"
+    },
+    "surco": {
+      "graph_path": "data/raw/surco.graphml",
+      "panel_path": "data/processed/legacy-od-surco.json",
+      "panel_version": "legacy-seed42-48x32",
+      "facilities_path": "data/processed/facilities-surco.json",
+      "centrality_path": "data/processed/centrality-surco.csv"
+    },
+    "la_molina": {
+      "graph_path": "data/raw/la_molina.graphml",
+      "panel_path": "data/processed/legacy-od-la_molina.json",
+      "panel_version": "legacy-seed42-48x32",
+      "facilities_path": "data/processed/facilities-la_molina.json",
+      "centrality_path": "data/processed/centrality-la_molina.csv"
+    }
+  },
+  "files": {
+    "data/processed/centrality-combined.csv": "1be3a048c31f44764c71944167fa829fdc9079cd2de3bb7e8e8818ea67f42ec9",
+    "data/processed/centrality-la_molina.csv": "954a0d4bb2288bc052a428137558dfd37b80a7ce7ab82a150d92003537b6734c",
+    "data/processed/centrality-surco.csv": "cb1be7c67ae643d0a7746309058f0e5c03aeabc75c2cd1b37a459388deba99fa",
+    "data/processed/facilities-combined.json": "9263b056c4286b9ca0e70536b33e104bf9bf646d71e354ace007f720f19f910d",
+    "data/processed/facilities-la_molina.json": "42356c39c100297b9c8db703bfd0dec0cf4b3f6ba87673683c5b5ab783985d68",
+    "data/processed/facilities-surco.json": "1f97c2d4038be4b9d5183d9fedcc57416283e546fe0f7a65378654b77dd83781",
+    "data/processed/legacy-od-combined.json": "bf8db8b20088d221433321c6832546f7b03fe8c38a3de71ff84001fe375c4e03",
+    "data/processed/legacy-od-la_molina.json": "066017219da7062cfc39e7462f458c67d6093f9e657681d6ac790ce7576d822a",
+    "data/processed/legacy-od-surco.json": "6b21c6f50a37e02e141b1d7f043c4c80b401c0c87cf6f39f7e9f029a180957de",
+    "data/raw/boundaries.geojson": "6c7e2420eab2a304271eb6ccf659a18904dcf4e6131aebbb1afb4ada85c18d3e",
+    "data/raw/combined.graphml": "8ce42fadd17a16f533736af8ecbcd2c913a0f8295ef93e067a955f2fce6e6985",
+    "data/raw/context.graphml": "197e7caa5f5180a00c81c805050f9e1ecd222e2460bcc570ee5f7c523f6b262c",
+    "data/raw/la_molina.graphml": "4b8c2ad4b187fefc8e14e5bcfe882693ba3c69ed27e28956a191037b4a38c480",
+    "data/raw/pois.geojson": "ea4e8a122010068436e603176c6252d1e60b7e3080505ee901edc039954131e8",
+    "data/raw/queries.json": "02dc3650c0b7ceb60f99dffcd70d85ef20033438578cdb88d872e7f315dbcf7e",
+    "data/raw/source-manifest.json": "9f4c22d022d0be7d5ec573a819a7daec768c9fa33da5b14cf3abb3429c77d1ce",
+    "data/raw/surco.graphml": "a3d4695c6b415b598ffd4a780741a38f2c521e2fc4f226d830e5466602376dcb"
+  }
+}

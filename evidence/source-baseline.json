@@ -1,0 +1,36 @@
+{
+  "verified_at_utc": "2026-12-01T17:07:25.033356+00:00",
+  "passed": true,
+  "test_summary": "============================= 13 passed in 33.20s =============================",
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-09,
+  "comparisons": [
+    {
+      "source_area": "conjunta",
+      "cases_verified": 36,
+      "max_absolute_error": 0.0
+    },
+    {
+      "source_area": "surco",
+      "cases_verified": 37,
+      "max_absolute_error": 0.0
+    },
+    {
+      "source_area": "molina",
+      "cases_verified": 39,
+      "max_absolute_error": 0.0
+    }
+  ],
+  "elapsed_seconds": 77.617,
+  "python_version": "3.11.9",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "networkx": "3.6.1",
+    "shapely": "2.2.0",
+    "osmnx": "2.1.2",
+    "pandas": "3.1.2",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0"
+  }
+}

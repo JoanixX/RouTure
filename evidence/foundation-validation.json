@@ -1,0 +1,67 @@
+{
+  "validated_at_utc": "2026-12-01T17:13:27.281085+00:00",
+  "completed_backlog_items": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05"
+  ],
+  "dataset": {
+    "dataset_version": "osm-lima-20261128",
+    "dataset_fingerprint": "be7c378384f65c295ff55a03c5d321b92b99312b273430253941ab3cc9bdd6a6",
+    "areas": [
+      "combined",
+      "la_molina",
+      "surco"
+    ],
+    "source_repository": "https://github.com/joako-baneado/robustez-vial-surco-lamolina",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "crs": "EPSG:32718"
+  },
+  "engine_fingerprint": "1f6554fec030ed4da8327b0dd89fc2aff225124ab8005a9232abebc21ec4619a",
+  "dependency_constraints_sha256": "3cca536cb7c729c7d5cf453f3d4034dc98e3d19cad83405f90a8982989d429ce",
+  "windows": {
+    "python_version": "3.11.9",
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 27.442,
+    "lint_passed": true,
+    "dependency_check_passed": true
+  },
+  "linux": {
+    "image": "routure-validation:local",
+    "image_manifest_sha256": "701793cfd275089327cf0a9d3ddc1dd60ff4f950fa0aa78c00bd465bce285b47",
+    "python_family": "3.11",
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 13.85,
+    "dependency_groups": [
+      "core",
+      "dev"
+    ],
+    "dependency_check_passed": true,
+    "network": "none",
+    "read_only_image_filesystem": true,
+    "temporary_writable_directory": "/tmp"
+  },
+  "historical_closure_regression": {
+    "cases": 112,
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-09,
+    "passed": true
+  },
+  "source_baseline_report": "evidence/source-baseline.json",
+  "original_delivery_unchanged": true,
+  "pending": [
+    "expanded_research_panels",
+    "runtime_pilot",
+    "new_research_study",
+    "http_api",
+    "streamlit_ui",
+    "deployment"
+  ]
+}

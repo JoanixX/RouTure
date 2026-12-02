@@ -1,0 +1,2521 @@
+{
+  "source": "Academic delivery: results/node_cases_*.csv and results/edge_cases_*.csv",
+  "cases": [
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9983427253447006,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.009937360668999307
+      },
+      "target_id": "393864254"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.5434587813620072,
+        "scc_count": 89.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.8404321155055811,
+        "od_reachable": 0.7063802083333334,
+        "od_count": 1536.0,
+        "od_surviving": 1085.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "target_id": "472558144"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.5434587813620072,
+        "scc_count": 89.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.8404321155055811,
+        "od_reachable": 0.7063802083333334,
+        "od_count": 1536.0,
+        "od_surviving": 1085.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "target_id": "4497467906"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9978170402968902,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.015189472961386397
+      },
+      "target_id": "393864276"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9982494143584096,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.014866471782967072
+      },
+      "target_id": "421229667"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9999402173989012,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "target_id": "421229368"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "target_id": "421229582"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9781959378733572,
+        "scc_count": 87.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "target_id": "421229660"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9998334131122671,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "target_id": "421229465"
+    },
+    {
+      "area_id": "combined",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9781959378733572,
+        "scc_count": 87.0,
+        "wcc_fraction": 0.9870071684587813,
+        "wcc_count": 29.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "target_id": "421229419"
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9984680667649365,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.009937360668999307
+      },
+      "arcs": [
+        [
+          1273702812,
+          393864254,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9998746585797641,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0013240634474611657
+      },
+      "arcs": [
+        [
+          393864253,
+          393864254,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9993806812384588,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          393863872,
+          393864276,
+          0
+        ],
+        [
+          393864276,
+          393863872,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9982494143584096,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.014866471782967072
+      },
+      "arcs": [
+        [
+          393864276,
+          421229667,
+          0
+        ],
+        [
+          421229667,
+          393864276,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9984680667649365,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.009937360668999307
+      },
+      "arcs": [
+        [
+          393864254,
+          393863589,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9998746585797641,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0013240634474611657
+      },
+      "arcs": [
+        [
+          393864254,
+          4053997495,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9995604117050014,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.004133104341589644
+      },
+      "arcs": [
+        [
+          393864275,
+          393864276,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "arcs": [
+        [
+          421229667,
+          421229660,
+          0
+        ],
+        [
+          421229660,
+          421229667,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229667,
+          4367396277,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.99973981248393,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          419866894,
+          393864276,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9999784450040167,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.00020167283264838076
+      },
+      "arcs": [
+        [
+          421229293,
+          421229368,
+          0
+        ],
+        [
+          421229368,
+          421229293,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9999617723948847,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229368,
+          421229365,
+          0
+        ],
+        [
+          421229365,
+          421229368,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9999402173989012,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "arcs": [
+        [
+          421229368,
+          421229465,
+          0
+        ],
+        [
+          421229465,
+          421229368,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229462,
+          421229465,
+          0
+        ],
+        [
+          421229465,
+          421229462,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9998334131122671,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "arcs": [
+        [
+          421229465,
+          421229582,
+          0
+        ],
+        [
+          421229582,
+          421229465,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "arcs": [
+        [
+          421229419,
+          421229660,
+          0
+        ],
+        [
+          421229660,
+          421229419,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9997915003039951,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0002475839525873935
+      },
+      "arcs": [
+        [
+          421229419,
+          421229582,
+          0
+        ],
+        [
+          421229582,
+          421229419,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 87.0,
+        "wcc_fraction": 0.9871565113500598,
+        "wcc_count": 29.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229419,
+          13967624315,
+          0
+        ],
+        [
+          13967624315,
+          421229419,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9783452807646356,
+        "scc_count": 87.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229660,
+          5712491013,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229582,
+          421229636,
+          0
+        ],
+        [
+          421229636,
+          421229582,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421229582,
+          421229589,
+          0
+        ],
+        [
+          421229589,
+          421229582,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.5434587813620072,
+        "scc_count": 87.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.8581311226897808,
+        "od_reachable": 0.7174479166666666,
+        "od_count": 1536.0,
+        "od_surviving": 1102.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          13591094244,
+          472558144,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.5434587813620072,
+        "scc_count": 90.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.8404321155055811,
+        "od_reachable": 0.7063802083333334,
+        "od_count": 1536.0,
+        "od_surviving": 1085.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          472558144,
+          4497467906,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9993800603916724,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          4497467906,
+          472558415,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.543757467144564,
+        "scc_count": 88.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.8769672400495547,
+        "od_reachable": 0.7376302083333334,
+        "od_count": 1536.0,
+        "od_surviving": 1133.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          4497467906,
+          3788360425,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "combined",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.978494623655914,
+        "scc_count": 86.0,
+        "wcc_fraction": 0.9873058542413381,
+        "wcc_count": 28.0,
+        "efficiency_ratio": 0.9969098188159897,
+        "od_reachable": 1.0,
+        "od_count": 1536.0,
+        "od_surviving": 1536.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          472558250,
+          472558144,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.7289579158316634,
+        "scc_count": 61.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9251549591823227,
+        "od_reachable": 0.831989247311828,
+        "od_count": 1488.0,
+        "od_surviving": 1238.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0019689448493945354
+      },
+      "target_id": "472558144"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.7289579158316634,
+        "scc_count": 61.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.8981985697313526,
+        "od_reachable": 0.8111559139784946,
+        "od_count": 1488.0,
+        "od_surviving": 1207.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0020702687016806577
+      },
+      "target_id": "4497467906"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9973352466676721,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.027687077483986265
+      },
+      "target_id": "421241691"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9792691673092133,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.2713851653881134
+      },
+      "target_id": "421241692"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9792691673092133,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.2713851653881134
+      },
+      "target_id": "421228932"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.966933867735471,
+        "scc_count": 59.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9839350535650094,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.019782574141061767
+      },
+      "target_id": "463008276"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9742292675799838,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.31904186541072893
+      },
+      "target_id": "463007688"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9983915671613646,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.004435303033102044
+      },
+      "target_id": "386851431"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.7277054108216433,
+        "scc_count": 64.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9110827890532024,
+        "od_reachable": 0.8151881720430108,
+        "od_count": 1488.0,
+        "od_surviving": 1213.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "target_id": "3788360383"
+    },
+    {
+      "area_id": "surco",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.7277054108216433,
+        "scc_count": 64.0,
+        "wcc_fraction": 0.9777054108216433,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9110827890532024,
+        "od_reachable": 0.8151881720430108,
+        "od_count": 1488.0,
+        "od_surviving": 1213.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "target_id": "5413182485"
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9993644303017005,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          386851431,
+          316069682,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9990271368596639,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          386851431,
+          3246794233,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9973423515547283,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.027687077483986265
+      },
+      "arcs": [
+        [
+          421241690,
+          421241691,
+          0
+        ],
+        [
+          421241691,
+          421241690,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9973352466676721,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.027687077483986265
+      },
+      "arcs": [
+        [
+          421241691,
+          421241692,
+          0
+        ],
+        [
+          421241692,
+          421241691,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421241692,
+          421241912,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9792691673092133,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.2713851653881134
+      },
+      "arcs": [
+        [
+          421241692,
+          421228932,
+          0
+        ],
+        [
+          421228932,
+          421241692,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421241698,
+          421228932,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9999928951129439,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          421241695,
+          421241691,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9998715588464708,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          316072842,
+          463007688,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9937534099919623,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          316072868,
+          463008276,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.7297094188376754,
+        "scc_count": 59.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9282293999705521,
+        "od_reachable": 0.831989247311828,
+        "od_count": 1488.0,
+        "od_surviving": 1238.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          13591094244,
+          472558144,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9889553177382905,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          4497467906,
+          472558415,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.7289579158316634,
+        "scc_count": 60.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.912570040927743,
+        "od_reachable": 0.8151881720430108,
+        "od_count": 1488.0,
+        "od_surviving": 1213.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          4497467906,
+          3788360425,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.7289579158316634,
+        "scc_count": 62.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9251549591823227,
+        "od_reachable": 0.831989247311828,
+        "od_count": 1488.0,
+        "od_surviving": 1238.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0019689448493945354
+      },
+      "arcs": [
+        [
+          472558144,
+          4497467906,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9969255592117706,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          472558250,
+          472558144,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9994086619354853,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          3788360379,
+          3788360383,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.7277054108216433,
+        "scc_count": 65.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9110827890532024,
+        "od_reachable": 0.8151881720430108,
+        "od_count": 1488.0,
+        "od_surviving": 1213.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          3788360383,
+          5413182485,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.7282064128256514,
+        "scc_count": 63.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.912570040927743,
+        "od_reachable": 0.8151881720430108,
+        "od_count": 1488.0,
+        "od_surviving": 1213.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          3788360425,
+          3788360383,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9992460593415444,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          463007688,
+          463008276,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9943857323810438,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.02582450093094175
+      },
+      "arcs": [
+        [
+          463007688,
+          316072864,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9981232237947214,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.014362128735548185
+      },
+      "arcs": [
+        [
+          421228932,
+          421228938,
+          0
+        ],
+        [
+          421228938,
+          421228932,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9993745004950736,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          463008276,
+          11101953099,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9671843687374749,
+        "scc_count": 59.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9845605530699358,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          463008276,
+          8088707315,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9994496262463239,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          316069681,
+          386851431,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.974357708733513,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.31904186541072893
+      },
+      "arcs": [
+        [
+          5413182485,
+          463007688,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9996572671798793,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          5413182485,
+          8088707310,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "surco",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.967434869739479,
+        "scc_count": 58.0,
+        "wcc_fraction": 0.9779559118236473,
+        "wcc_count": 11.0,
+        "efficiency_ratio": 0.9990271368596639,
+        "od_reachable": 1.0,
+        "od_count": 1488.0,
+        "od_surviving": 1488.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          386850385,
+          386851431,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9659763313609467,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9948031418949806,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.033650263412489
+      },
+      "target_id": "1245539504"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9656065088757396,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9699040308034432,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.41665962782742016
+      },
+      "target_id": "411673100"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9589497041420119,
+        "scc_count": 61.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9931773497712674,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.023875733868754523
+      },
+      "target_id": "10038059955"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.966715976331361,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9951141198789141,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.02343732538135357
+      },
+      "target_id": "1834091391"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9589497041420119,
+        "scc_count": 61.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9931773497712674,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.023875733868754523
+      },
+      "target_id": "10038059956"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.966715976331361,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9984960801227508,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.018639519772983837
+      },
+      "target_id": "6302684550"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9926401249512197,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.07928334517320579
+      },
+      "target_id": "411673164"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9926401249512197,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.07928334517320579
+      },
+      "target_id": "4366634495"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.966715976331361,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9995219126287018,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0024916423491271322
+      },
+      "target_id": "440214147"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "node",
+      "expected": {
+        "scc_fraction": 0.9622781065088757,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9767011834319527,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9779521132540597,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.3911002513920404
+      },
+      "target_id": "430555102"
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9656065088757396,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9998874550908334,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          1724989863,
+          10038059955,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9990304086050936,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          411673092,
+          1245539504,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.966715976331361,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9937824103755217,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.04202490355464805
+      },
+      "arcs": [
+        [
+          411673100,
+          5718485024,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9977759178420434,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.010058354875031594
+      },
+      "arcs": [
+        [
+          411673100,
+          4166785044,
+          0
+        ],
+        [
+          4166785044,
+          411673100,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9992908720216442,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          411673100,
+          5718485025,
+          0
+        ],
+        [
+          5718485025,
+          411673100,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9926401249512197,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.07928334517320579
+      },
+      "arcs": [
+        [
+          411673164,
+          4366634495,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9996700733335052,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          440214145,
+          440214147,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9998405746698349,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0020217988782372798
+      },
+      "arcs": [
+        [
+          440214147,
+          440214186,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9995894512729757,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0021784902058448186
+      },
+      "arcs": [
+        [
+          440214147,
+          1574302379,
+          0
+        ],
+        [
+          1574302379,
+          440214147,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9966930228137445,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.029537528848654238
+      },
+      "arcs": [
+        [
+          1834091379,
+          1245539504,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9993466406508662,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          1834091391,
+          430552978,
+          0
+        ],
+        [
+          430552978,
+          1834091391,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9966474060608231,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.02242708406217886
+      },
+      "arcs": [
+        [
+          1834091391,
+          1834091381,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9971809561430929,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          1834091391,
+          430553984,
+          0
+        ],
+        [
+          430553984,
+          1834091391,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9589497041420119,
+        "scc_count": 62.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9931773497712674,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.023875733868754523
+      },
+      "arcs": [
+        [
+          10038059955,
+          10038059956,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9988475525826742,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          10038059956,
+          3738262363,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9626479289940828,
+        "scc_count": 54.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9989405446404038,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.007826307999580062
+      },
+      "arcs": [
+        [
+          10038059956,
+          411672103,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9995922849260221,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.006135491887955702
+      },
+      "arcs": [
+        [
+          10688448404,
+          6302684550,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9967096601168673,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.031134719061902683
+      },
+      "arcs": [
+        [
+          1245539504,
+          6129383105,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9989387453326201,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          1245539504,
+          411673164,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9981945892318085,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          4366634495,
+          411673165,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9994611046291945,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.007064908608533926
+      },
+      "arcs": [
+        [
+          4366634495,
+          4366634500,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.970613158781799,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.41665962782742016
+      },
+      "arcs": [
+        [
+          1273466441,
+          411673100,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9997697753006357,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          6302684550,
+          430555034,
+          0
+        ],
+        [
+          430555034,
+          6302684550,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9987011351027558,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.016020843166039023
+      },
+      "arcs": [
+        [
+          6302684550,
+          430555102,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9939573305789456,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.07635904349489953
+      },
+      "arcs": [
+        [
+          10281072252,
+          411673164,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9663461538461539,
+        "scc_count": 46.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9962143097406753,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.01864462091627994
+      },
+      "arcs": [
+        [
+          3738262361,
+          10038059955,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.998009625220026,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.02144869319144327
+      },
+      "arcs": [
+        [
+          10688626473,
+          1834091391,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9670857988165681,
+        "scc_count": 44.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 1.0,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.0
+      },
+      "arcs": [
+        [
+          430555101,
+          430555102,
+          0
+        ],
+        [
+          430555102,
+          430555101,
+          0
+        ]
+      ]
+    },
+    {
+      "area_id": "la_molina",
+      "kind": "edge",
+      "expected": {
+        "scc_fraction": 0.9622781065088757,
+        "scc_count": 45.0,
+        "wcc_fraction": 0.9770710059171598,
+        "wcc_count": 21.0,
+        "efficiency_ratio": 0.9779521132540597,
+        "od_reachable": 1.0,
+        "od_count": 1426.0,
+        "od_surviving": 1426.0,
+        "detour_median": 0.0,
+        "detour_p90": 0.3911002513920404
+      },
+      "arcs": [
+        [
+          430555102,
+          14402072476,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "police",
+    "node_id": "11822456827",
+    "name": "DEMUNA",
+    "snap_distance_m": 45.69199344009205
+  },
+  {
+    "kind": "police",
+    "node_id": "1024445515",
+    "name": "Puesto de auxilio rápido",
+    "snap_distance_m": 31.291434347669515
+  },
+  {
+    "kind": "hospital",
+    "node_id": "8301948853",
+    "name": "Hospital Carlos Alcántara Butterfield",
+    "snap_distance_m": 54.61599238030716
+  },
+  {
+    "kind": "police",
+    "node_id": "13206315930",
+    "name": "Comisaría PNP Santa Felicia",
+    "snap_distance_m": 37.24898204543356
+  },
+  {
+    "kind": "police",
+    "node_id": "1273954349",
+    "name": "Comisaría PNP La Molina",
+    "snap_distance_m": 24.4683256157616
+  },
+  {
+    "kind": "police",
+    "node_id": "4354635952",
+    "name": "Divincri - La Molina",
+    "snap_distance_m": 63.06261785901873
+  },
+  {
+    "kind": "police",
+    "node_id": "471061960",
+    "name": "Central de seguridad integral",
+    "snap_distance_m": 79.57343905885654
+  },
+  {
+    "kind": "police",
+    "node_id": "422442169",
+    "name": "Comisaría La Praderas",
+    "snap_distance_m": 34.04524007476836
+  },
+  {
+    "kind": "hospital",
+    "node_id": "1574755800",
+    "name": "Centro Médico Municipal Molisalud",
+    "snap_distance_m": 42.77804248589395
+  },
+  {
+    "kind": "police",
+    "node_id": "471054843",
+    "name": null,
+    "snap_distance_m": 24.73109123469806
+  }
+]
