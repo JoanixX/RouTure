@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-01T16:48:04.698720+00:00",
+  "source_repository": "https://github.com/joako-baneado/robustez-vial-surco-lamolina",
+  "source_kind": "local_academic_delivery",
+  "source_data_license": "ODbL-1.0",
+  "source_code_license_files": [],
+  "raw_manifest_verified": true,
+  "raw_asset_checks": [
+    {
+      "path": "data/raw/boundaries.geojson",
+      "sha256": "6c7e2420eab2a304271eb6ccf659a18904dcf4e6131aebbb1afb4ada85c18d3e"
+    },
+    {
+      "path": "data/raw/conjunta.graphml",
+      "sha256": "8ce42fadd17a16f533736af8ecbcd2c913a0f8295ef93e067a955f2fce6e6985"
+    },
+    {
+      "path": "data/raw/context.graphml",
+      "sha256": "197e7caa5f5180a00c81c805050f9e1ecd222e2460bcc570ee5f7c523f6b262c"
+    },
+    {
+      "path": "data/raw/molina.graphml",
+      "sha256": "4b8c2ad4b187fefc8e14e5bcfe882693ba3c69ed27e28956a191037b4a38c480"
+    },
+    {
+      "path": "data/raw/pois.geojson",
+      "sha256": "ea4e8a122010068436e603176c6252d1e60b7e3080505ee901edc039954131e8"
+    },
+    {
+      "path": "data/raw/queries.json",
+      "sha256": "02dc3650c0b7ceb60f99dffcd70d85ef20033438578cdb88d872e7f315dbcf7e"
+    },
+    {
+      "path": "data/raw/surco.graphml",
+      "sha256": "a3d4695c6b415b598ffd4a780741a38f2c521e2fc4f226d830e5466602376dcb"
+    }
+  ],
+  "inventory_fingerprint": "997a53cbe95d7178ea20cdbbb122b62749a8b0decd0bd95507a880dc21766d3b",
+  "file_count": 71,
+  "total_bytes": 53434368,
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 455,
+      "sha256": "534126972073b04616d5912351286d6893876daa951f3bed832ca5aac0e44391"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4429,
+      "sha256": "733397fbd771d0662ac1da381072f83a7f5be803cee02f791a7380d34ddae809"
+    },
+    {
+      "path": "REFERENCIAS_VERIFICADAS.md",
+      "size_bytes": 3240,
+      "sha256": "c27375dbf41db1353e08c0d16ed589483a7dafd180ca52f425160c75cc2928bb"
+    },
+    {
+      "path": "app.py",
+      "size_bytes": 15568,
+      "sha256": "023efdec80414644a9fe17ba22ac7c2198d14b5b19bcba1b604223d34074d07f"
+    },
+    {
+      "path": "data/raw/boundaries.geojson",
+      "size_bytes": 23454,
+      "sha256": "6c7e2420eab2a304271eb6ccf659a18904dcf4e6131aebbb1afb4ada85c18d3e"
+    },
+    {
+      "path": "data/raw/conjunta.graphml",
+      "size_bytes": 8540059,
+      "sha256": "8ce42fadd17a16f533736af8ecbcd2c913a0f8295ef93e067a955f2fce6e6985"
+    },
+    {
+      "path": "data/raw/context.graphml",
+      "size_bytes": 16747181,
+      "sha256": "197e7caa5f5180a00c81c805050f9e1ecd222e2460bcc570ee5f7c523f6b262c"
+    },
+    {
+      "path": "data/raw/manifest.json",
+      "size_bytes": 89402,
+      "sha256": "9f4c22d022d0be7d5ec573a819a7daec768c9fa33da5b14cf3abb3429c77d1ce"
+    },
+    {
+      "path": "data/raw/molina.graphml",
+      "size_bytes": 3485230,
+      "sha256": "4b8c2ad4b187fefc8e14e5bcfe882693ba3c69ed27e28956a191037b4a38c480"
+    },
+    {
+      "path": "data/raw/pois.geojson",
+      "size_bytes": 12994,
+      "sha256": "ea4e8a122010068436e603176c6252d1e60b7e3080505ee901edc039954131e8"
+    },
+    {
+      "path": "data/raw/queries.json",
+      "size_bytes": 127484,
+      "sha256": "02dc3650c0b7ceb60f99dffcd70d85ef20033438578cdb88d872e7f315dbcf7e"
+    },
+    {
+      "path": "data/raw/surco.graphml",
+      "size_bytes": 5031454,
+      "sha256": "a3d4695c6b415b598ffd4a780741a38f2c521e2fc4f226d830e5466602376dcb"
+    },
+    {
+      "path": "data/tp_original/TP_complexnetworks.ipynb",
+      "size_bytes": 862293,
+      "sha256": "b2a6b95d5524d5c0bd370428c70daa7e3c80ceaccee2734cbbc887b5c069a429"
+    },
+    {
+      "path": "data/tp_original/grafo_lamolina_proyectado.graphml",
+      "size_bytes": 3093512,
+      "sha256": "c2576e529776057cede281be9580be821e0631c9c0ad2890ad40a4c172705a90"
+    },
+    {
+      "path": "data/tp_original/grafo_surco_lamolina_proyectado.graphml",
+      "size_bytes": 7692521,
+      "sha256": "3fc155243179b8fd0b58225aeb085387152765625aa342e6ff73ad4261985fa7"
+    },
+    {
+      "path": "data/tp_original/grafo_surco_proyectado.graphml",
+      "size_bytes": 4489263,
+      "sha256": "1d70cbbb38400d9ecec35abb63d45b6e4c22f8d4ba076512192058ecf9859db5"
+    },
+    {
+      "path": "data/tp_original/manifest.json",
+      "size_bytes": 1936,
+      "sha256": "3781fbf6f7c9dd6f3b2ce6d4c1478e9cd2d873dd1a71f903455dd6402593754f"
+    },
+    {
+      "path": "data/tp_original/metricas_robustez.json",
+      "size_bytes": 8059,
+      "sha256": "74ec78fd040c0bd4d2adbe6e82fb8e090e8d94f535d3d4d33819bafe053a78bf"
+    },
+    {
+      "path": "paper/main.tex",
+      "size_bytes": 26893,
+      "sha256": "70ed6074d6c4f64ac19ecf1d644036a715ae7073aff43df212d62fefe88cd33c"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 575,
+      "sha256": "7e1c159475b431af01511e65855946f75df5d507b160211fc4ee6738fb871d5b"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "size_bytes": 1387,
+      "sha256": "931bf0a4a199ba5620058408aad84b20e6319a1a2e574998f9e28c4dad1a62a1"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 80,
+      "sha256": "8b87edc24ded83a5f7d5075be4c2f6b30eddb5eda0a9746b48a1b37fb891f51b"
+    },
+    {
+      "path": "results/article_summary.json",
+      "size_bytes": 188,
+      "sha256": "02eef6302fe43605e0a88868944d11edd7d38bb02a12133c0134ff88d09b483a"
+    },
+    {
+      "path": "results/attack_sensitivity.csv",
+      "size_bytes": 4747,
+      "sha256": "f0a7a186b6b3b5b71a27580a4c8c00745d53524c7c16822e35f99cd1d3c76140"
+    },
+    {
+      "path": "results/attribute_quality.csv",
+      "size_bytes": 676,
+      "sha256": "40179861e7c03e87cd164dc062715124bfd044d65fbd8ff5c5478a1b7b075076"
+    },
+    {
+      "path": "results/centrality_conjunta.csv",
+      "size_bytes": 752990,
+      "sha256": "1be3a048c31f44764c71944167fa829fdc9079cd2de3bb7e8e8818ea67f42ec9"
+    },
+    {
+      "path": "results/centrality_molina.csv",
+      "size_bytes": 296928,
+      "sha256": "954a0d4bb2288bc052a428137558dfd37b80a7ce7ab82a150d92003537b6734c"
+    },
+    {
+      "path": "results/centrality_sensitivity.csv",
+      "size_bytes": 418,
+      "sha256": "ed2342ffad32a2e1912b0e78e5c05bc747342945ecb68ba1b48258cbcddb8209"
+    },
+    {
+      "path": "results/centrality_surco.csv",
+      "size_bytes": 452315,
+      "sha256": "cb1be7c67ae643d0a7746309058f0e5c03aeabc75c2cd1b37a459388deba99fa"
+    },
+    {
+      "path": "results/comparison_repository_tf.csv",
+      "size_bytes": 294,
+      "sha256": "d9e0eb4f2932e926bf4ced5e179f1b4eb16c171c8591e43527a96dbbb263946f"
+    },
+    {
+      "path": "results/continuity_tp_tf.csv",
+      "size_bytes": 549,
+      "sha256": "8ad0d067f04303587969434aec4c4a1abeec3e699818f0c9886d424b8efb77da"
+    },
+    {
+      "path": "results/curves_conjunta.csv",
+      "size_bytes": 103967,
+      "sha256": "7bf84615b4c880981238e6758a92758ff1d7057373fd0674bfc7489cf7224479"
+    },
+    {
+      "path": "results/curves_molina.csv",
+      "size_bytes": 102058,
+      "sha256": "5b2e2af2bb99e04c0c4f55b47648222b1990ae04d27de7430d48c0c3f9961931"
+    },
+    {
+      "path": "results/curves_summary.csv",
+      "size_bytes": 55218,
+      "sha256": "aa11864e0b971a6748ac50258af6ff083c2a269b4d57e15a4742665a6a551560"
+    },
+    {
+      "path": "results/curves_surco.csv",
+      "size_bytes": 102453,
+      "sha256": "987c62ad1c105758200ab095ae377423919b975e3ca4beb6a50fc6b6c3b1c88b"
+    },
+    {
+      "path": "results/edge_cases_conjunta.csv",
+      "size_bytes": 5723,
+      "sha256": "6caa49c2ca12b692e8f4288670bca14c21a71c70337964d8e20ba9662d1475b1"
+    },
+    {
+      "path": "results/edge_cases_molina.csv",
+      "size_bytes": 6146,
+      "sha256": "8beb35feee148101b2750b7ba6e1ff83cc924b96be129c9c292d9b301643c788"
+    },
+    {
+      "path": "results/edge_cases_surco.csv",
+      "size_bytes": 5573,
+      "sha256": "bb7c482bd5ad8608d4040cad982cd351ecf8dffbb9c7556f9e914d918d0b50ce"
+    },
+    {
+      "path": "results/morphology.csv",
+      "size_bytes": 1173,
+      "sha256": "17b8f784b0dac9819d630feafddc55b5b19dab2ad3304954174cdcca65d99e68"
+    },
+    {
+      "path": "results/node_cases_conjunta.csv",
+      "size_bytes": 1951,
+      "sha256": "097e7de4f295619e09eb77ac053f8dad6f04633f6f9b3c267733f48173aeb243"
+    },
+    {
+      "path": "results/node_cases_molina.csv",
+      "size_bytes": 1793,
+      "sha256": "afb1b656711c8ddeed3b47bfaf8dcf2770daa3e033d71c65deb017ff324f6496"
+    },
+    {
+      "path": "results/node_cases_surco.csv",
+      "size_bytes": 1909,
+      "sha256": "e3eb36b3ea51e9d8f878f76690d5f05f60055432a9837c306d59cb3dd654f770"
+    },
+    {
+      "path": "results/nodes_conjunta.csv",
+      "size_bytes": 524622,
+      "sha256": "3362f952460084fd482f97b8fbd1b61c60e6c8464b7dc13b8a6138c87a221ab5"
+    },
+    {
+      "path": "results/nodes_molina.csv",
+      "size_bytes": 212023,
+      "sha256": "f434058396e3fa16ca5bf2a738a127516cd4c7379595821aed27283736945942"
+    },
+    {
+      "path": "results/nodes_surco.csv",
+      "size_bytes": 311764,
+      "sha256": "fc3473c6582b998fbd18d1b8b124d47b88a31c6b55719bbb475e0dbd481a6823"
+    },
+    {
+      "path": "results/notebook_execution.json",
+      "size_bytes": 124,
+      "sha256": "f94327bb26afc86166bd48980c0694748ec76eb905fc6035f3946eab7aed784e"
+    },
+    {
+      "path": "results/od_conjunta.json",
+      "size_bytes": 42638,
+      "sha256": "bf8db8b20088d221433321c6832546f7b03fe8c38a3de71ff84001fe375c4e03"
+    },
+    {
+      "path": "results/od_molina.json",
+      "size_bytes": 40947,
+      "sha256": "066017219da7062cfc39e7462f458c67d6093f9e657681d6ac790ce7576d822a"
+    },
+    {
+      "path": "results/od_panel_sensitivity.csv",
+      "size_bytes": 2149,
+      "sha256": "ecc3a27000d74400975e9a8658b5ec7f907766f46a1d23e3d99d26b20e64f57e"
+    },
+    {
+      "path": "results/od_surco.json",
+      "size_bytes": 41863,
+      "sha256": "6b21c6f50a37e02e141b1d7f043c4c80b401c0c87cf6f39f7e9f029a180957de"
+    },
+    {
+      "path": "results/pois_conjunta.csv",
+      "size_bytes": 4561,
+      "sha256": "8b2eb7698600fad257d1a83c06b8e3df56ecb2d65a9948bbfac8ef6f6fa190ed"
+    },
+    {
+      "path": "results/pois_molina.csv",
+      "size_bytes": 1590,
+      "sha256": "86eb8ccd89413bab685f2d55621cb09d117788b62ae605a4dfb20fd977acd0d6"
+    },
+    {
+      "path": "results/pois_surco.csv",
+      "size_bytes": 3091,
+      "sha256": "c17bd7126387b6d3cd1597bb3f00f9c7552234d4023103635d88df31f3333d58"
+    },
+    {
+      "path": "results/robustness_auc.csv",
+      "size_bytes": 10073,
+      "sha256": "2757d9fef2a498b32b5d806d73ed7e616760ced427b3d824c22d23e0019b3799"
+    },
+    {
+      "path": "results/run_manifest.json",
+      "size_bytes": 3266,
+      "sha256": "05946190c2c41170ede0565375fc1cc03c8cdf2f3b3e0e027a7776b26430b843"
+    },
+    {
+      "path": "results/sensitivity_conjunta.csv",
+      "size_bytes": 972,
+      "sha256": "ff0d39b324e833b62a0129874060ed8d86dc28a174b5e0effeff98efaf109140"
+    },
+    {
+      "path": "results/sensitivity_molina.csv",
+      "size_bytes": 913,
+      "sha256": "1f098d800458c49583b7e2f88ad00c9094f0704abf5a6b1f8757ea4d985926bb"
+    },
+    {
+      "path": "results/sensitivity_surco.csv",
+      "size_bytes": 952,
+      "sha256": "b43d73c47ef075af5c6ea861e6fcde77117ad785136e745c395b932ebe7df7c5"
+    },
+    {
+      "path": "results/validation.json",
+      "size_bytes": 1523,
+      "sha256": "ab6081d44d16406a61c8bab56637117ca6c219c32d7854dc8c196dcc93796cc7"
+    },
+    {
+      "path": "src/vial/__init__.py",
+      "size_bytes": 85,
+      "sha256": "577e27afa206cdc43c8c4ebd3f7c27f07fa2cbaa954fbf58c0625cee4736ec9e"
+    },
+    {
+      "path": "src/vial/acquire.py",
+      "size_bytes": 5250,
+      "sha256": "7b449b830ad296f41c45915a3412f1a46c6626512350c83c4322e6e2efe1eeaf"
+    },
+    {
+      "path": "src/vial/common.py",
+      "size_bytes": 1067,
+      "sha256": "71fb411b8a691797bc1593e954b2e20a8c95b6bbbc8e280ab12210d9a916b17e"
+    },
+    {
+      "path": "src/vial/figures.py",
+      "size_bytes": 7374,
+      "sha256": "3350b6c31d44d8491c2c10f3f9ea4f1f9978edf53e259ffcecb6d1afe9aeb9bb"
+    },
+    {
+      "path": "src/vial/metrics.py",
+      "size_bytes": 7102,
+      "sha256": "7dc209dd298c229b7ec950a97af632b19bb7b2b14a64eb7216bffa9e7c6af99f"
+    },
+    {
+      "path": "src/vial/recover_tp.py",
+      "size_bytes": 4950,
+      "sha256": "9b3039646dc51b71bb0f7d09086f611e28cf24963650fae5bebe7147fd078a4f"
+    },
+    {
+      "path": "src/vial/report.py",
+      "size_bytes": 25697,
+      "sha256": "0a989cc754419fd2daf28ba3ee67f28db23e12613efd3f4e2ec154f98a229af3"
+    },
+    {
+      "path": "src/vial/research.py",
+      "size_bytes": 17311,
+      "sha256": "d2d049b065f56c4485d82756633f61f954c13c5ba94a1df151ec32330769d750"
+    },
+    {
+      "path": "src/vial/validate.py",
+      "size_bytes": 2355,
+      "sha256": "0ec1d4098e4c9ee34b910fac6c1ce5f2da3684ecdf5645c84ace48b27a64664d"
+    },
+    {
+      "path": "tests/test_app.py",
+      "size_bytes": 1202,
+      "sha256": "34becee814a6eac40e42d00e6f4729c9a368f65bc41c07947c7ae31a5514029b"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "size_bytes": 3222,
+      "sha256": "597c216f519da13410d0edc1d38512db7d0f540a97d34f355dd2e3943f4c644c"
+    },
+    {
+      "path": "tests/test_tp_reference.py",
+      "size_bytes": 1144,
+      "sha256": "8bae2c221d81e58a58d7d76e67674b38d9ecbff7b449fb456b0b57ed4bd03af7"
+    }
+  ]
+}
