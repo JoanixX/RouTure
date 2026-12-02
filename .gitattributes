@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Frozen artifact hashes describe bytes, which must survive cross-platform checkouts.
+data/** -text
